@@ -1,0 +1,93 @@
+@font-face{font-family:Title;src:url(kanit.woff2);font-weight:900;font-style:italic}
+@font-face{font-family:Bar;src:url(rajdhani.woff2);font-weight:700}
+:root{--pop:#60f8db;color:#fff;background:#070915;font:bold 17px Bar,'Malgun Gothic',sans-serif}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;touch-action:manipulation;user-select:none}
+body,h1,p{margin:0}body{overflow:hidden}button{color:inherit;cursor:pointer;font:inherit;background:#151829dd;border:1px solid #ffffff32;border-radius:9px;min-height:42px;padding:0 16px}
+button:focus-visible,button.focus{outline:3px solid white;outline-offset:3px}button:hover{background:#42425e}
+[hidden]{display:none!important}main,#screen,#race,#hero,.scrim,iframe{position:absolute;inset:0;height:100dvh;width:100%;border:none;overflow:hidden}
+#hero{left:auto;width:91%;background-size:cover;background-position:65% 44%;transition:opacity .15s}
+.scrim{background:linear-gradient(0deg,#070915 7%,#070915e8 19%,transparent 55%,#05071833 85%,#050718bc),linear-gradient(90deg,#070915 10%,#070915c7 31%,transparent 76%)}
+header,.top,.meta,.launch,.rail,.legend,.logo{display:flex;align-items:center;gap:12px}
+header,footer,.copy{position:absolute;left:5vw;right:5vw}
+header{top:4%;justify-content:space-between}
+.logo{font:italic 900 clamp(23px,2.45vw,40px)/1 Title;letter-spacing:-.035em;gap:.17em}
+.logo em{color:var(--pop)}
+.logo i{height:1em;width:1.19em;background:var(--pop);clip-path:polygon(0 100%,63% 0,80% 0,100% 100%,76% 100%,66% 43%,48% 72%,64% 72%,65% 88%,36% 88%,28% 100%);margin-right:7px}
+.top button,#pause{display:grid;place-items:center;font:23px Arial;padding:0;width:44px;background:#090c1ccc;backdrop-filter:blur(10px)}
+#sound svg{width:23px;fill:none;stroke:white;stroke-width:2}
+.copy{top:41%;transform:translateY(-50%);width:57%;pointer-events:none}
+.meta{font-size:clamp(14px,1.1vw,21px);letter-spacing:.02em}
+.meta strong{padding:.35em .76em;background:var(--pop);color:#090b1c;border-radius:5px}
+.meta span{color:#e1dff7}
+h1{font:italic 900 min(8.25vw,12.1vh)/.86 Title;letter-spacing:-.045em;margin:.23em 0;filter:drop-shadow(0 5px 0 #09082155)}
+h1 span{display:block;color:var(--pop)}
+#blurb{font:600 clamp(14px,1.25vw,22px)/1.55 'Malgun Gothic',sans-serif;letter-spacing:-.04em;color:#e4e3ee;word-break:keep-all;max-width:32em;text-shadow:0 2px 6px #050518}
+.launch{margin-top:3vh;pointer-events:auto}
+.launch button,.go{padding:0 1.7em;min-height:clamp(44px,7.4vh,76px);font-size:clamp(16px,1.37vw,23px);font-weight:900}
+#start,.go{background:var(--pop);border:0;color:#080d1b}
+#start:hover,.go:hover{filter:brightness(1.16)}
+footer{bottom:3.2%}.rail{margin-bottom:1.35vh}.rail b{font-size:20px;letter-spacing:.09em}.line{height:1px;flex:1;background:#ffffff38}
+.rail span{color:var(--pop)}.rail button{font:25px/1 Arial;min-height:30px;width:38px;padding:0}
+nav{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:1vw;padding:4px}
+nav button{aspect-ratio:1.35;position:relative;padding:0;background-size:cover!important;background-position:60% center!important;isolation:isolate;border:0;border-radius:7px;text-align:left;box-shadow:0 3px 16px #0006;opacity:.78}
+nav button:after{content:'';position:absolute;inset:0;z-index:-1;border-radius:inherit;background:linear-gradient(transparent 38%,#04081af0)}
+nav b{position:absolute;left:7%;bottom:7%;text-shadow:1px 1px 4px black;font:italic 900 min(1.05vw,2vh)/1 Title;max-width:90%}
+nav button[aria-current=true]{opacity:1;outline:3px solid var(--pop);outline-offset:3px;transform:translateY(-4px)}
+nav button:hover{opacity:1}
+.legend{justify-content:space-between;margin-top:1.7vh;font-size:13px;letter-spacing:.015em;color:#a7adc5}
+#screen{display:grid;place-items:center;background:#050714;touch-action:none}
+#viewport{width:min(100vw,177.7778dvh);aspect-ratio:16/9;position:relative}
+canvas{display:block;width:100%;height:100%;touch-action:none}
+#pause,#return{position:absolute;right:10px;top:10px;min-height:36px;font-size:16px}
+#pause{top:calc(50% - 20px);right:5px;opacity:.78}
+#return{left:50%;transform:translateX(-50%);right:auto;top:4px;background:#090912c9;font-size:13px}
+#demo{position:absolute;bottom:4%;background:#070817da;border:1px solid #fffe;padding:10px 22px;border-radius:30px}
+#touch{display:none}
+dialog{width:min(94vw,610px);max-height:94dvh;overflow:auto;background:linear-gradient(140deg,#1a1e36,#0b0b1c);color:white;border:1px solid #ffffff38;border-radius:21px;padding:clamp(18px,3vw,38px);box-shadow:0 28px 150px #010210bf}
+dialog::backdrop{background:#030613b8;backdrop-filter:blur(10px)}
+article{display:grid;gap:13px}
+article h2{margin:0;font:italic 900 38px/1.1 Title,'Malgun Gothic',sans-serif;color:var(--pop)}
+article p{font:600 15px/1.6 'Malgun Gothic',sans-serif;color:#d9dbef;word-break:keep-all}
+article small{color:#acb7d6;font:700 16px Bar,'Malgun Gothic'}
+article label{display:block;color:#bdc3d9;font-size:14px}
+.opts{display:flex;gap:8px;flex-wrap:wrap}.opts button{flex:1;white-space:nowrap;font-size:15px;padding:6px 9px}.opts button.on{color:var(--pop);border-color:var(--pop);background:#232842}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}.keys button{font-size:14px;padding:3px}
+@media(orientation:portrait){
+ #hero{width:100%;height:57%;background-position:69% center}
+ .scrim{background:linear-gradient(#0709158c,transparent 24%,#07091511 30%,#070915 56%)}
+ header,footer,.copy{left:5vw;right:5vw}.copy{width:90%;top:49%;transform:translateY(-42%)}
+ header{top:2.5%}.top{gap:5px}.top button{width:35px;min-height:35px;font-size:18px}
+ h1{font-size:min(13vw,7vh);line-height:.91;margin:.21em 0}
+ .meta{font-size:12px}.launch{margin-top:1.5vh}.launch button{padding:0 1em;flex:1;min-height:5.6vh;font-size:15px}
+ #blurb{font-size:clamp(12px,1.65vh,17px);line-height:1.35}
+ footer{bottom:2.5%}nav{grid-template-columns:repeat(4,1fr);gap:1.25vh 2.6vw}nav button{aspect-ratio:auto;height:10vh}
+ nav b{font-size:min(2.8vw,1.7vh)}.legend{display:none}.rail{margin-bottom:.9vh;gap:7px}.rail b{font-size:14px}.rail span{font-size:13px}
+ .rail button{min-height:24px;width:25px;font-size:19px}
+}
+@media(orientation:landscape) and (max-height:570px){
+ header{top:2%}.top button{width:34px;min-height:33px;font-size:18px}.copy{top:40%;width:65%}.meta{font-size:12px}
+ h1{font-size:11vh}#blurb{font-size:12px;line-height:1.2}.launch{margin-top:1.7vh}
+ .launch button{font-size:13px;min-height:35px}.legend{display:none}.rail{margin:0 0 4px}.rail button{min-height:22px}
+ nav button{height:17vh;aspect-ratio:auto}nav b{font-size:1.2vw}.rail b,.rail span{font-size:14px}
+ footer{bottom:1.6%}
+}
+@media(pointer:coarse),(max-width:720px){
+ #touch{display:flex;position:absolute;left:2%;right:2%;bottom:3%;justify-content:space-between;pointer-events:none}
+ #touch div{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:4px}
+ #touch button{pointer-events:auto;background:#070e21a8;border-color:#fff7;min-height:0;padding:0;width:clamp(41px,8.4vw,70px);height:clamp(41px,13vh,66px);font-size:14px;touch-action:none}
+ #touch button.down{background:var(--pop);color:#040612}
+ #touch button:nth-child(1){grid-area:2/1}#touch button:nth-child(2){grid-area:2/3}
+ #touch button:nth-child(3){grid-area:1/2}#touch button:nth-child(4){grid-area:2/2}
+ #touch.rhythm{justify-content:center;bottom:0}#touch.rhythm div{display:flex;gap:1.3vw}
+ #touch.rhythm button{width:19vw;height:10vh}
+}
+@media(orientation:portrait){
+ #touch{bottom:10%}#screen #touch button{height:13vw;width:14vw}#screen #touch.rhythm button{width:21vw}
+ #screen #touch.rhythm{bottom:15%}#viewport{margin-bottom:17vh}
+}
+@media(max-width:370px){.logo{font-size:20px}.top button{width:30px;min-height:32px}.copy{top:45%}.rail b{font-size:12px}}
+
+@media(orientation:portrait){
+ footer .legend{display:flex;position:absolute;bottom:-2.05vh;left:0;right:0;font-size:10px;line-height:1}
+ .legend span:first-child{display:none}
+}
