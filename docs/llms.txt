@@ -1,0 +1,29 @@
+# ASTRA ARCADE
+
+> Original 8-game browser arcade for 1 or 2 players on a single screen, with offline support (`sw.js`), gamepad support, Canvas 2D, Three.js, and Web Audio.
+> 한국어 요약: 한 화면에서 혼자 또는 둘이 즐기는 오리지널 브라우저 게임 여덟 편(오프라인 플레이·패드·터치 지원).
+
+## Play Online & Downloads
+
+- [ASTRA ARCADE Lobby](https://shinjaehyun20.github.io/astra-arcade/): Main 8-game browser arcade selector
+- [APEX DRIVE (Standalone Page)](https://shinjaehyun20.github.io/astra-arcade/apex.html): Split-screen racing across Seoul Hangang, Gangwon mountain roads, circuit, and Swiss Alps
+- [PC Offline ZIP Release](https://github.com/shinjaehyun20/astra-arcade/releases/latest/download/astra-arcade-offline.zip)
+- [GitHub Repository](https://github.com/shinjaehyun20/astra-arcade)
+
+## 8 Playable Games
+
+1. **BEAT SYNCHRON** (`#beat-synchron`): 4-lane rhythm combo game with EDM, rock, and K-pop style tracks (1P / 2P score battle)
+2. **IRON DISTRICT** (`#iron-district`): Side-scrolling rainy transit-corridor action protecting the train across 4 zones (1P / 2P co-op)
+3. **ECLIPSE** (`#eclipse`): 3 classes, 5-room gear progression, and eclipse boss dungeon (1P / 2P co-op)
+4. **NEON BREACH** (`#neon-breach`): Split-screen SF arena to halt drones or deplete the opponent core (1P / 2P vs)
+5. **ORBITAL WAR** (`#orbital-war`): Fleet-to-ground Operation ARK 07 across 3 civilizations and 9 sectors (1P / 2P co-op or vs)
+6. **ZERO IMPACT** (`#zero-impact`): 3 fighters with combos and super finishers, first to 2 rounds (1P / 2P vs)
+7. **APEX DRIVE** (`#apex-drive` / `apex.html`): Split-screen racing with car garage and tuning across 4 courses (1P / 2P split-screen)
+8. **STREET LEAGUE** (`#street-league`): Pick basketball, soccer, or tennis and race to 5 points (1P / 2P vs)
+
+## Documentation
+
+- [Game Designs (Korean)](https://github.com/shinjaehyun20/astra-arcade/blob/main/manual/games.md)
+- [Production & Automation Guide (Korean)](https://github.com/shinjaehyun20/astra-arcade/blob/main/manual/production.md)
+- [Offline & Kiosk Guide (Korean)](https://github.com/shinjaehyun20/astra-arcade/blob/main/OFFLINE.md)
+- [Changelog](https://github.com/shinjaehyun20/astra-arcade/blob/main/CHANGELOG.md)
